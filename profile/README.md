@@ -2,7 +2,7 @@
 Knowledge representation research and development in The University of Manchester
 
 
-## Relevant Repositories
+## Some Relevant Repositories
 
 ### Ontology Engineering
 - **[DeepOnto](https://github.com/KRR-Oxford/DeepOnto)** (2024): A Python library for ontology engineering with deep learning, including ontology interfaces such as verbalisation, taxonomy extraction and reasoning, and tools and resources such as BERTMap, BERTSubs, Bio-ML and OntoLAMA.
