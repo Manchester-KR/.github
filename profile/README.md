@@ -5,15 +5,15 @@ Knowledge representation research and development in The University of Mancheste
 ## Relevant Repositories
 
 ### Ontology Engineering
-- **[DeepOnto](https://github.com/KRR-Oxford/DeepOnto)**: A Python library for ontology engineering with deep learning, including ontology interfaces such as verbalisation, taxonomy extraction and reasoning, and tools and resources such as BERTMap, BERTSubs, Bio-ML and OntoLAMA.
-- **[GenOM](https://github.com/AlanS87/genom-pipeline)**: ontology matching with description generation and large language models. 
+- **[DeepOnto](https://github.com/KRR-Oxford/DeepOnto)** (2024): A Python library for ontology engineering with deep learning, including ontology interfaces such as verbalisation, taxonomy extraction and reasoning, and tools and resources such as BERTMap, BERTSubs, Bio-ML and OntoLAMA.
+- **[GenOM](https://github.com/AlanS87/genom-pipeline)** (2026): ontology matching with description generation and large language models. 
 
 ### Ontology Embedding
-- **[OWL2Vec*](https://github.com/KRR-Oxford/OWL2Vec-Star)**: text-aware ontology embedding with word2vec.
-- **[Box^2EL](https://github.com/KRR-Oxford/BoxSquaredEL)**: box-based embedding of Description Logic EL++.
-- **[TransBox](https://github.com/HuiYang1997/TransBox)**: EL++-closed ontology embedding.
-- **[HiT](https://github.com/KRR-Oxford/HierarchyTransformers)**: language model for hierarchy encoder.
-- **[OnT](https://github.com/HuiYang1997/OnT)**: Extension of HiT from taxonomy to ontology of OWL EL. 
+- **[OWL2Vec*](https://github.com/KRR-Oxford/OWL2Vec-Star)** (2020): text-aware ontology embedding with word2vec.
+- **[HiT](https://github.com/KRR-Oxford/HierarchyTransformers)** (2024): language model for hierarchy encoder.
+- **[OnT](https://github.com/HuiYang1997/OnT)** (2025): Extension of HiT from taxonomy to ontology of OWL EL.
+- **[Box^2EL](https://github.com/KRR-Oxford/BoxSquaredEL)** (2024): box-based embedding of Description Logic EL++.
+- **[TransBox](https://github.com/HuiYang1997/TransBox)** (2025): EL++-closed ontology embedding.
 
 ### Ontology Learning
-- **[EmSI & GeSI](https://github.com/PierreWoL/SILM/)**: methods of schema inference from table repository.
+- **[EmSI & GeSI](https://github.com/PierreWoL/SILM/)** (2026): methods of schema inference from table repository.
