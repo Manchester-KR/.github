@@ -6,6 +6,7 @@ Knowledge representation research and development in The University of Mancheste
 
 ### Ontology Engineering
 - **[DeepOnto](https://github.com/KRR-Oxford/DeepOnto)** (2024): A Python library for ontology engineering with deep learning, including ontology interfaces such as verbalisation, taxonomy extraction and reasoning, and tools and resources such as BERTMap, BERTSubs, Bio-ML and OntoLAMA.
+- **[LLMap-Prelim](https://github.com/KRR-Oxford/LLMap-Prelim)** (2023): Preliminary research on generative large language models for ontology matching.
 - **[GenOM](https://github.com/AlanS87/genom-pipeline)** (2026): ontology matching with description generation and large language models. 
 
 ### Ontology Embedding
